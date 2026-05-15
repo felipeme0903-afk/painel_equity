@@ -1,4 +1,4 @@
-# Equity Dashboard — Mercado Brasileiro
+# Painel Equity B3 — Mercado Brasileiro
 
 Painel Streamlit para análise técnica, fundamental, valuation e forecast estocástico de ações da B3.
 
@@ -120,13 +120,13 @@ git config user.email "seu@email.com"
 git add .
 git commit -m "feat: initial commit - equity dashboard streamlit"
 
-# 3. criar repo no GitHub (opção A: instalando gh CLI)
-winget install GitHub.cli
-gh auth login
-gh repo create equity-dashboard --public --source=. --push
+# 3. criar repo no GitHub (gh CLI já instalado via winget)
+gh auth login            # uma vez: HTTPS → Login with browser
+gh repo create painel-equity-b3 --public --source=. --push \
+    --description "Painel Streamlit para análise de ações da B3 (técnica, fundamental, valuation, GBM forecast)"
 
-# 3. (opção B: criar manualmente em github.com/new e depois)
-git remote add origin https://github.com/SEU_USUARIO/equity-dashboard.git
+# alternativa manual (criar repo em github.com/new):
+git remote add origin https://github.com/SEU_USUARIO/painel-equity-b3.git
 git branch -M main
 git push -u origin main
 ```
