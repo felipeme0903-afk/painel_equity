@@ -28,7 +28,8 @@ equity-dashboard/
 │   ├── 2_Analise_Setorial.py       # comparativo entre setores
 │   ├── 3_Valuation.py              # sub/sobreprecificadas
 │   ├── 4_Forecast_Estocastico.py   # GBM + notícias
-│   └── 5_Briefing_Macro.py         # briefing sell-side
+│   ├── 5_Briefing_Macro.py         # briefing sell-side
+│   └── 6_FIIs_Real_Estate.py       # monitor de FIIs (tijolo vs papel)
 └── .streamlit/
     ├── config.toml                 # tema
     └── secrets.toml.example        # template de chave API
@@ -68,7 +69,7 @@ equity-dashboard/
    ```
 4. Deploy. URL pública em ~1 min.
 
-## As 5 abas
+## As 6 abas
 
 ### 1. Visão Geral
 - KPIs macro (índices globais, FX, commodities, BTC)
@@ -99,10 +100,16 @@ equity-dashboard/
 - Notícias do **Google News RSS** filtradas pelo ticker/empresa
 
 ### 5. Briefing Macro
-- Prompt sell-side de 5 blocos (agenda, mercados, macro BR/política, macro internacional, **crédito privado/M&A em 4 sub-blocos**)
+- Prompt sell-side de 6 blocos (agenda, mercados, macro BR/política, macro internacional, **crédito privado/M&A em 4 sub-blocos**, **FIIs/imobiliário em 4 sub-blocos**)
 - Geração automática via Claude se `ANTHROPIC_API_KEY` estiver configurada
 - Fallback: copia o prompt pronto pra colar em qualquer LLM
-- Feed paralelo com manchetes do Google News (9 temas em 3 colunas)
+- Feed paralelo com manchetes do Google News (12 temas em 3 colunas, incluindo FIIs)
+
+### 6. FIIs / Real Estate
+- Monitor do mercado imobiliário por **segmento** (shoppings, logística, crédito/papel, lajes, híbridos/FOFs) + gestoras + âncoras macro
+- **3 snapshots semestrais** de preço (12m / 6m / hoje), retorno log de 1 ano e **σ anualizado**
+- Resumo por segmento + **scatter risco × retorno**
+- **Performance base 100** por segmento vs IFIX nos últimos 12 meses
 
 ## Subir pro GitHub
 

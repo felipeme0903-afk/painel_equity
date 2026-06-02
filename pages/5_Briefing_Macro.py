@@ -105,6 +105,9 @@ queries_macro = [
     "debênture emissão Brasil",
     "FIDC crédito privado Brasil",
     "M&A Brasil aquisição",
+    "IFIX fundos imobiliários",
+    "FII dividendos rendimento distribuição",
+    "vacância lajes corporativas escritórios",
 ]
 
 n_por_query = st.slider("Manchetes por tema", 2, 6, 4, key="bf_n_per_q")
@@ -136,7 +139,8 @@ for i, q in enumerate(queries_macro):
 st.markdown("---")
 st.caption(
     "O briefing usa o prompt sell-side macro descrito na sua tese. "
-    "O modelo busca notícias das últimas 24–48h e estrutura em 5 blocos. "
+    "O modelo busca notícias das últimas 24–48h e estrutura em 6 blocos. "
     "O bloco de crédito privado é o mais detalhado (4 sub-blocos: deal do dia, "
-    "spreads, risco latente, posicionamento)."
+    "spreads, risco latente, posicionamento); o bloco de FIIs cobre IFIX, "
+    "yields, P/VP, vacância e posicionamento tijolo vs papel."
 )

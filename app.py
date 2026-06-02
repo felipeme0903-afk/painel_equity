@@ -32,7 +32,7 @@ st.markdown(
     f"""
     ### Bem-vindo
 
-    Este painel reúne **5 áreas de análise** acessíveis pela barra lateral esquerda:
+    Este painel reúne **6 áreas de análise** acessíveis pela barra lateral esquerda:
 
     | # | Aba | O que faz |
     |---|-----|-----------|
@@ -40,7 +40,8 @@ st.markdown(
     | 2 | **Análise Setorial** | Comparativo entre setores, performance vs Ibovespa, filtros de market cap |
     | 3 | **Valuation** | Identifica papéis sub/sobreprecificados via Z-score contra peers do setor |
     | 4 | **Forecast Estocástico** | Monte Carlo GBM para projetar preços + ranking de oportunidades + notícias |
-    | 5 | **Briefing Macro** | Briefing sell-side diário (macro Brasil + global + crédito privado) |
+    | 5 | **Briefing Macro** | Briefing sell-side diário (macro Brasil + global + crédito privado + FIIs) |
+    | 6 | **FIIs / Real Estate** | Monitor do mercado imobiliário: tijolo vs papel, janelas semestrais, retorno × risco |
 
     ---
 

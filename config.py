@@ -67,6 +67,30 @@ SETORES_CURADOS = {
     ],
 }
 
+# ───────── Universo de FIIs / Real Estate ─────────
+# Segmentos do mercado imobiliário + gestoras + âncoras macro de referência.
+FII_SEGMENTOS = {
+    "Gestoras (Donos do Mercado)": ["BPAC11.SA", "PAX", "ITSA4.SA"],
+    "FIIs — Shoppings":            ["XPML11.SA", "HSML11.SA", "VISC11.SA", "HGBS11.SA"],
+    "FIIs — Logística":            ["BTLG11.SA", "HGLG11.SA", "XPLG11.SA", "BRCO11.SA", "PATL11.SA"],
+    "FIIs — Crédito (Papel)":      ["KNCR11.SA", "RBRR11.SA", "BTCI11.SA", "CPTS11.SA", "MXRF11.SA"],
+    "FIIs — Escritórios (Lajes)":  ["PVBI11.SA", "BRCR11.SA", "HGRE11.SA", "RBRP11.SA", "JSRE11.SA"],
+    "FIIs — Híbridos/FOFs":        ["RBRF11.SA", "KFOF11.SA", "HFOF11.SA"],
+    "Macroeconomia":               ["IFIX.SA", "^BVSP", "USDBRL=X", "GC=F", "CL=F"],
+}
+
+# Tickers que ficam mais legíveis com nome amigável na tabela.
+FII_RENOMEAR = {
+    "PAX":       "Pátria Investments (USD)",
+    "BPAC11.SA": "BTG Pactual",
+    "ITSA4.SA":  "Itaúsa",
+    "IFIX.SA":   "Índice FIIs (IFIX)",
+    "^BVSP":     "IBOVESPA",
+    "USDBRL=X":  "Dólar",
+    "GC=F":      "Ouro",
+    "CL=F":      "Petróleo",
+}
+
 # Macro / referências globais
 MACRO_TICKERS = {
     "^IXIC": "Nasdaq",
